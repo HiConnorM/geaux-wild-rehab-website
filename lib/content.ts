@@ -1,3 +1,5 @@
+export const amazonWishlistUrl = 'https://www.amazon.com/hz/wishlist/ls/23OP3NB47RNH3?ref_=wl_share&viewType=grid'
+
 // Mock content data - structured for easy CMS migration later
 
 export interface Species {
