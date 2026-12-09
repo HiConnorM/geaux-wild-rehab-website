@@ -1,6 +1,7 @@
 import { TransitionLink } from '@/components/page-transition/transition-link'
 import { Heart, Gift, ArrowRight } from 'lucide-react'
 import { Button } from '@/components/ui/button'
+import { amazonWishlistUrl } from '@/lib/content'
 
 const supportOptions = [
   {
@@ -16,7 +17,7 @@ const supportOptions = [
     icon: Gift,
     title: 'Shop Our Wishlist',
     description: 'Purchase much-needed supplies from our Amazon Wishlist and have them delivered directly to us.',
-    href: 'https://www.amazon.com/hz/wishlist/ls/example',
+    href: amazonWishlistUrl,
     cta: 'View Wishlist',
     external: true,
     accent: 'bg-amber-500',
